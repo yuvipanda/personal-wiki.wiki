@@ -1,5 +1,9 @@
 Partial list of things I learnt. 
 
+## May 11, 2015 ##
+
+Apparently I learnt nothing today! Maybe `gettatr` in python can take a default value - does that count?
+
 ## May 10, 2015 ##
 
 * Reading 'Pro OpenSSH'. 
