@@ -20,3 +20,6 @@ I'm slowly learning to recognize burn out well before it happens and attempt to 
 ## Long term fixes ##
 
 The only true long term fix is to 'work' only a sustainable amount. This differs from person to person, time to time, work environment to work environment, etc. Personally, I think just taking 'weekends off' is a great start, I think - and one I struggle with constantly. I've been meaning to write a github streaks style app but counts 'streaks' as number of weekends when I didn't make any commits. Would be useful, I think. Another general problem is that I stay in the office for too long, too late - unsure what the fix here is.
+
+## Useful links ##
+http://chadfowler.com/blog/2014/01/22/the-crunch-mode-antipattern/
